@@ -1,0 +1,3 @@
+n,tag,runs,best,mean,std,worst,mean_generations,mean_ls_calls,mean_t_best_s
+318,ox_ls1.0,5,421.5310,422.0951,0.8942,423.6257,971.4,19466.8,146.53
+318,ox_pure_ga,5,452.0383,459.9355,8.3665,471.2687,323206.0,0.0,138.84
